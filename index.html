@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mireille Umuhire - Creative Portfolio</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/cv.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Mireille</span>
+                <span class="logo-dot">.</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#cv" class="nav-link">CV</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Hi, I'm</span>
+                    <span class="title-name">Mireille Umuhire</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="typing-text"></span>
+                    <span class="cursor">|</span>
+                </p>
+                <p class="hero-description">
+                    Creating beautiful digital experiences through web development and graphic design
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/mireill__.ee/?hl=en" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        Hello! I'm Mireille, a passionate creative professional based in Kigali, Rwanda. 
+                        I love bringing ideas to life through code and design.
+                    </p>
+                    <p>
+                        With a background in networking and cybersecurity from Lycee Apade, I've developed 
+                        a unique perspective that combines technical expertise with creative flair. My journey 
+                        in web development and graphic design allows me to create digital experiences that are 
+                        both beautiful and functional.
+                    </p>
+                    <p>
+                        When I'm not coding or designing, you can find me exploring new creative techniques, 
+                        staying up-to-date with the latest design trends, and connecting with fellow creatives.
+                    </p>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <h3>Web Development</h3>
+                            <p>HTML, CSS, JavaScript</p>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-palette"></i>
+                            <h3>Graphic Design</h3>
+                            <p>Visual Identity & Branding</p>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-bullhorn"></i>
+                            <h3>Social Media</h3>
+                            <p>Strategy & Content Creation</p>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Digital Marketing</h3>
+                            <p>Analytics & Reporting</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                My Work
+            </h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">Graphic Design</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Web Development Projects -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="project-preview">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Memory Card Game</h3>
+                            <p>An interactive memory matching game with smooth animations and score tracking</p>
+                            <div class="card-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">HTML5</span>
+                            </div>
+                            <a href="projects/memory-game/index.html" target="_blank" class="card-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="project-preview">
+                                <i class="fas fa-cloud-sun"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Weather Dashboard</h3>
+                            <p>A beautiful weather app with real-time data and animated weather icons</p>
+                            <div class="card-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">API</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                            <a href="projects/weather-app/index.html" target="_blank" class="card-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Graphic Design Projects -->
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="project-preview design-preview">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Brand Identity Design</h3>
+                            <p>Complete brand identity package including logo, color palette, and style guide</p>
+                            <div class="card-tags">
+                                <span class="tag">Branding</span>
+                                <span class="tag">Logo Design</span>
+                                <span class="tag">Typography</span>
+                            </div>
+                            <button class="card-link view-design-btn" data-project="brand">
+                                View Design <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="project-preview design-preview">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Social Media Graphics</h3>
+                            <p>Eye-catching social media templates and promotional graphics</p>
+                            <div class="card-tags">
+                                <span class="tag">Social Media</span>
+                                <span class="tag">Graphics</span>
+                                <span class="tag">Marketing</span>
+                            </div>
+                            <button class="card-link view-design-btn" data-project="social">
+                                View Design <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                Curriculum Vitae
+            </h2>
+            
+            <div class="cv-header-actions">
+                <button class="btn btn-primary cv-toggle" id="cvToggle">
+                    <i class="fas fa-eye"></i> <span class="toggle-text">View CV</span>
+                </button>
+                <a href="assets/Resume Mireille Umuhire.pdf" download class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Download PDF
+                </a>
+            </div>
+
+            <div class="cv-content" id="cvContent">
+                <!-- Personal Details -->
+                <div class="cv-section-block">
+                    <h3 class="cv-section-title">
+                        <i class="fas fa-user"></i>
+                        Personal Details
+                    </h3>
+                    <div class="cv-details-grid">
+                        <div class="cv-detail">
+                            <span class="detail-label">Full Name</span>
+                            <span class="detail-value">Mireille Umuhire</span>
+                        </div>
+                        <div class="cv-detail">
+                            <span class="detail-label">Email</span>
+                            <span class="detail-value">mireilleumuhire@gmail.com</span>
+                        </div>
+                        <div class="cv-detail">
+                            <span class="detail-label">Phone</span>
+                            <span class="detail-value">+250783116454</span>
+                        </div>
+                        <div class="cv-detail">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">Kicukiro, Kigali, Rwanda</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="cv-section-block">
+                    <h3 class="cv-section-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        Education
+                    </h3>
+                    <div class="cv-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Lycee Apade, Kicukiro</h4>
+                                <p class="timeline-description">
+                                    Gained practical experience in setting up and maintaining local area networks (LANs) 
+                                    to support organizational communication needs. Learned to implement basic cybersecurity 
+                                    measures to protect network integrity and prevent unauthorized access.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Employment -->
+                <div class="cv-section-block">
+                    <h3 class="cv-section-title">
+                        <i class="fas fa-briefcase"></i>
+                        Employment
+                    </h3>
+                    <div class="cv-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-header">
+                                    <h4>Cashier</h4>
+                                    <span class="timeline-date">Aug 2025 - Oct 2025</span>
+                                </div>
+                                <p class="timeline-company">Lion's Cafe, Gikondo</p>
+                                <ul class="timeline-list">
+                                    <li>Worked as a cashier, delivering good service</li>
+                                    <li>Processed customer transactions accurately and efficiently, ensuring a smooth checkout experience</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div class="cv-section-block">
+                    <h3 class="cv-section-title">
+                        <i class="fas fa-star"></i>
+                        Skills
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">Social Media Strategy</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">Content Creation</span>
+                                <span class="skill-level">Good</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">Analytics and Reporting</span>
+                                <span class="skill-level">Good</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span class="skill-name">Digital Marketing</span>
+                                <span class="skill-level">Good</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-bar" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="cv-section-block">
+                    <h3 class="cv-section-title">
+                        <i class="fas fa-language"></i>
+                        Languages
+                    </h3>
+                    <div class="languages-grid">
+                        <div class="language-item">
+                            <span class="language-name">English</span>
+                            <div class="language-dots">
+                                <span class="dot filled"></span>
+                                <span class="dot filled"></span>
+                                <span class="dot filled"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="language-level">Good</span>
+                        </div>
+                        <div class="language-item">
+                            <span class="language-name">Kinyarwanda</span>
+                            <div class="language-dots">
+                                <span class="dot filled"></span>
+                                <span class="dot filled"></span>
+                                <span class="dot filled"></span>
+                                <span class="dot filled"></span>
+                                <span class="dot filled"></span>
+                            </div>
+                            <span class="language-level">Very Good</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3>Let's Create Something Amazing Together!</h3>
+                    <p>
+                        I'm always excited to work on new projects and collaborate with creative minds. 
+                        Whether you need a website, graphic design, or social media management, 
+                        I'd love to hear from you!
+                    </p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:mireilleumuhire@gmail.com">mireilleumuhire@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <a href="tel:+250783116454">+250 783 116 454</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Kicukiro, Kigali, Rwanda</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Instagram</h4>
+                            <a href="https://www.instagram.com/mireill__.ee/?hl=en" target="_blank">@mireill__.ee</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mireille Umuhire. Designed with <i class="fas fa-heart"></i> and creativity.</p>
+        </div>
+    </footer>
+
+    <!-- Design Modal -->
+    <div class="design-modal" id="designModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
